@@ -1,0 +1,34 @@
+[
+  {
+    "id": "vta_004",
+    "fecha": "2026-10-16T09:10:00.000Z",
+    "cliente": "Clara Benítez",
+    "localidad": "Palermo",
+    "items": [
+      {
+        "productoId": "yeso_007",
+        "nombre": "Portasahumerios Labio",
+        "categoria": "Yeso",
+        "cantidad": 10,
+        "precioUnitario": 500,
+        "subtotal": 5000,
+        "imagen": "/img/portasahumerios-labio.jpg",
+        "esMayorista": false
+      },
+      {
+        "productoId": "sahu_003",
+        "nombre": "Sahumerio Triangulito (Paquete x10)",
+        "categoria": "Sahumerios Minorista",
+        "cantidad": 14,
+        "precioUnitario": 1000,
+        "subtotal": 14000,
+        "imagen": "/img/sahumeriotriangulo.jpg",
+        "esMayorista": false
+      }
+    ],
+    "total": 19000,
+    "totalUnidades": 24,
+    "estado": "completada",
+    "origen": "whatsapp"
+  }
+]

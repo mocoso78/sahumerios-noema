@@ -1,0 +1,635 @@
+[
+  {
+    "id": "yeso_1794710827426",
+    "nombre": "combo nena y alahjero",
+    "categoria": "Yeso",
+    "precio_minorista": 1200,
+    "precio_mayorista": 1000,
+    "cantidad_minima_mayorista": 20,
+    "stock": 20,
+    "imagen": "https://ayfnpelktgdrntgvmddg.supabase.co/storage/v1/object/public/imagenes_productos/prod_1794710774534_p81b5.jpg",
+    "imagenes": [
+      "https://ayfnpelktgdrntgvmddg.supabase.co/storage/v1/object/public/imagenes_productos/prod_1794710805779_f3bhf.jpg"
+    ]
+  },
+  {
+    "id": "yeso_1792161272800",
+    "nombre": "Bandeja mariposa",
+    "categoria": "Yeso",
+    "precio_minorista": 550,
+    "precio_mayorista": 300,
+    "cantidad_minima_mayorista": 20,
+    "stock": 8,
+    "imagen": "/img/bandeja mariposa.jpg"
+  },
+  {
+    "id": "yeso_001",
+    "nombre": "Estrellas de Mar",
+    "categoria": "Yeso",
+    "precio_minorista": 750,
+    "precio_mayorista": 450,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/estrellas-mar.jpg"
+  },
+  {
+    "id": "yeso_002",
+    "nombre": "Florero Regadera",
+    "categoria": "Yeso",
+    "precio_minorista": 1200,
+    "precio_mayorista": 950,
+    "cantidad_minima_mayorista": 20,
+    "stock": 99,
+    "imagen": "/img/florero-regadera.jpg"
+  },
+  {
+    "id": "yeso_003",
+    "nombre": "Florero Facetado",
+    "categoria": "Yeso",
+    "precio_minorista": 800,
+    "precio_mayorista": 550,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/florero-facetado.jpg"
+  },
+  {
+    "id": "yeso_004",
+    "nombre": "Flor de Loto",
+    "categoria": "Yeso",
+    "precio_minorista": 550,
+    "precio_mayorista": 300,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/flor-de-loto.jpg"
+  },
+  {
+    "id": "yeso_005",
+    "nombre": "Florero dona",
+    "categoria": "Yeso",
+    "precio_minorista": 900,
+    "precio_mayorista": 650,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/florero-dona.jpg"
+  },
+  {
+    "id": "yeso_006",
+    "nombre": "Alhajero Labrado",
+    "categoria": "Yeso",
+    "precio_minorista": 500,
+    "precio_mayorista": 300,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/alhajero-labrado.jpg"
+  },
+  {
+    "id": "yeso_007",
+    "nombre": "Portasahumerios Labio",
+    "categoria": "Yeso",
+    "precio_minorista": 500,
+    "precio_mayorista": 300,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/portasahumerios-labio.jpg"
+  },
+  {
+    "id": "yeso_008",
+    "nombre": "Souvenir Confirmación/Comunión (Paloma y Cruz)",
+    "categoria": "Yeso",
+    "precio_minorista": 800,
+    "precio_mayorista": 500,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/souvenir-paloma-cruz.jpg"
+  },
+  {
+    "id": "yeso_009",
+    "nombre": "Nena Soñadora",
+    "categoria": "Yeso",
+    "precio_minorista": 850,
+    "precio_mayorista": 550,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/nena-sonadora.jpg"
+  },
+  {
+    "id": "yeso_010",
+    "nombre": "Portavelas-Alhajero Constelaciones",
+    "categoria": "Yeso",
+    "precio_minorista": 800,
+    "precio_mayorista": 550,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/alhajero-constelaciones.jpg"
+  },
+  {
+    "id": "yeso_011",
+    "nombre": "Mano de Fátima",
+    "categoria": "Yeso",
+    "precio_minorista": 600,
+    "precio_mayorista": 300,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/mano-fatima.jpg"
+  },
+  {
+    "id": "yeso_012",
+    "nombre": "Souvenir Confirmación/Comunión (Niños rezando)",
+    "categoria": "Yeso",
+    "precio_minorista": 600,
+    "precio_mayorista": 300,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/souvenir-rezando.jpg"
+  },
+  {
+    "id": "yeso_013",
+    "nombre": "Florero Rayado",
+    "categoria": "Yeso",
+    "precio_minorista": 800,
+    "precio_mayorista": 550,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/florero-rayado.jpg"
+  },
+  {
+    "id": "yeso_014",
+    "nombre": "Bandeja Ovalada",
+    "categoria": "Yeso",
+    "precio_minorista": 500,
+    "precio_mayorista": 300,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/bandeja-ovalada.jpg"
+  },
+  {
+    "id": "yeso_015",
+    "nombre": "Cáliz Labrado",
+    "categoria": "Yeso",
+    "precio_minorista": 750,
+    "precio_mayorista": 550,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/caliz-labrado.jpg"
+  },
+  {
+    "id": "yeso_016",
+    "nombre": "Portavelas Doble",
+    "categoria": "Yeso",
+    "precio_minorista": 600,
+    "precio_mayorista": 450,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/portavelas-doble.jpg"
+  },
+  {
+    "id": "yeso_017",
+    "nombre": "Porta Vela Corazón Hexagonal",
+    "categoria": "Yeso",
+    "precio_minorista": 600,
+    "precio_mayorista": 400,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/portavela-corazon-hexa.jpg"
+  },
+  {
+    "id": "yeso_018",
+    "nombre": "Maceta Circular Interna",
+    "categoria": "Yeso",
+    "precio_minorista": 350,
+    "precio_mayorista": 200,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/maceta-circular.jpg"
+  },
+  {
+    "id": "yeso_019",
+    "nombre": "Macetita de Corazón",
+    "categoria": "Yeso",
+    "precio_minorista": 350,
+    "precio_mayorista": 200,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/macetita-corazon.jpg"
+  },
+  {
+    "id": "yeso_020",
+    "nombre": "Porta Vela de Estrella",
+    "categoria": "Yeso",
+    "precio_minorista": 750,
+    "precio_mayorista": 500,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/portavela-estrella.jpg"
+  },
+  {
+    "id": "yeso_021",
+    "nombre": "Portavela de Luna",
+    "categoria": "Yeso",
+    "precio_minorista": 700,
+    "precio_mayorista": 500,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/portavela-luna.jpg"
+  },
+  {
+    "id": "yeso_022",
+    "nombre": "Porta Vela Corazón Liso",
+    "categoria": "Yeso",
+    "precio_minorista": 750,
+    "precio_mayorista": 500,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/portavela-corazon.jpg"
+  },
+  {
+    "id": "yeso_023",
+    "nombre": "El Pensante",
+    "categoria": "Yeso",
+    "precio_minorista": 900,
+    "precio_mayorista": 750,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/el-pensante.jpg"
+  },
+  {
+    "id": "yeso_024",
+    "nombre": "Portasahumerios Ying Yang",
+    "categoria": "Yeso",
+    "precio_minorista": 550,
+    "precio_mayorista": 350,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/ying-yang.jpg"
+  },
+  {
+    "id": "yeso_025",
+    "nombre": "Bandeja Redonda Multiuso",
+    "categoria": "Yeso",
+    "precio_minorista": 220,
+    "precio_mayorista": 100,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/bandeja-redonda.jpg"
+  },
+  {
+    "id": "yeso_026",
+    "nombre": "Portavelas Alhajero con relieve",
+    "categoria": "Yeso",
+    "precio_minorista": 600,
+    "precio_mayorista": 350,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/alhajero-relieve.jpg"
+  },
+  {
+    "id": "yeso_027",
+    "nombre": "Posa Vasos (Pieza)",
+    "categoria": "Yeso",
+    "precio_minorista": 300,
+    "precio_mayorista": 100,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/posavasos.jpg"
+  },
+  {
+    "id": "yeso_028",
+    "nombre": "Portavelas-Alhajero Hexagonal",
+    "categoria": "Yeso",
+    "precio_minorista": 300,
+    "precio_mayorista": 150,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/alhajero-hexagonal.jpg"
+  },
+  {
+    "id": "yeso_029",
+    "nombre": "Souvenir Confirmación/Comunión ",
+    "categoria": "Yeso",
+    "precio_minorista": 900,
+    "precio_mayorista": 600,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/souvenir-comunion-confirmacion.jpg"
+  },
+  {
+    "id": "yeso_030",
+    "nombre": "Alhajero Corazón",
+    "categoria": "Yeso",
+    "precio_minorista": 500,
+    "precio_mayorista": 300,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/alhajero-corazon.jpg"
+  },
+  {
+    "id": "yeso_031",
+    "nombre": "Hornito Defumación",
+    "categoria": "Yeso",
+    "precio_minorista": 2500,
+    "precio_mayorista": 1900,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/hornito-defumacion.jpg"
+  },
+  {
+    "id": "yeso_032",
+    "nombre": "Cascada de Humo Cruda",
+    "categoria": "Yeso",
+    "precio_minorista": 1100,
+    "precio_mayorista": 800,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/cascada-humo.jpg"
+  },
+  {
+    "id": "yeso_033",
+    "nombre": "Bandeja Rayada",
+    "categoria": "Yeso",
+    "precio_minorista": 1400,
+    "precio_mayorista": 1100,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/bandeja-rayada.jpg"
+  },
+  {
+    "id": "yeso_034",
+    "nombre": "Alhajero Ostra",
+    "categoria": "Yeso",
+    "precio_minorista": 1400,
+    "precio_mayorista": 250,
+    "cantidad_minima_mayorista": 20,
+    "stock": 100,
+    "imagen": "/img/alhajero-ostra.jpg"
+  },
+  {
+    "id": "sahu_001",
+    "nombre": "Varilla Doble Empaste (Paquete x10)",
+    "categoria": "Sahumerios Minorista",
+    "precio_minorista": 900,
+    "precio_mayorista": null,
+    "cantidad_minima_mayorista": null,
+    "stock": 100,
+    "imagen": "/img/varilla-doble-10.jpg"
+  },
+  {
+    "id": "sahu_002",
+    "nombre": "Varilla Doble Empaste (Paquete x15)",
+    "categoria": "Sahumerios Minorista",
+    "precio_minorista": 1200,
+    "precio_mayorista": null,
+    "cantidad_minima_mayorista": null,
+    "stock": 100,
+    "imagen": "/img/varilla-doble-15.jpg"
+  },
+  {
+    "id": "sahu_003",
+    "nombre": "Varilla Triple Empaste (Paquete x10)",
+    "categoria": "Sahumerios Minorista",
+    "precio_minorista": 1100,
+    "precio_mayorista": null,
+    "cantidad_minima_mayorista": null,
+    "stock": 100,
+    "imagen": "/img/varilla-triple-10.jpg"
+  },
+  {
+    "id": "sahu_004",
+    "nombre": "Varilla Triple Empaste (Paquete x15)",
+    "categoria": "Sahumerios Minorista",
+    "precio_minorista": 1500,
+    "precio_mayorista": null,
+    "cantidad_minima_mayorista": null,
+    "stock": 100,
+    "imagen": "/img/varilla-triple-15.jpg"
+  },
+  {
+    "id": "sahu_005",
+    "nombre": "Triángulos Diferentes Aromas (Paquete x5)",
+    "categoria": "Sahumerios Minorista",
+    "precio_minorista": 550,
+    "precio_mayorista": null,
+    "cantidad_minima_mayorista": null,
+    "stock": 100,
+    "imagen": "/img/triangulos-5.jpg"
+  },
+  {
+    "id": "sahu_006",
+    "nombre": "Triángulos Diferentes Aromas (Paquete x10)",
+    "categoria": "Sahumerios Minorista",
+    "precio_minorista": 1100,
+    "precio_mayorista": null,
+    "cantidad_minima_mayorista": null,
+    "stock": 100,
+    "imagen": "/img/triangulos-10.jpg"
+  },
+  {
+    "id": "sahu_007",
+    "nombre": "Pastillas Defumación Neutros (Paquete x6)",
+    "categoria": "Defumación y Carbones",
+    "precio_minorista": 800,
+    "precio_mayorista": null,
+    "cantidad_minima_mayorista": null,
+    "stock": 100,
+    "imagen": "/img/pastillas-neutras-6.jpg"
+  },
+  {
+    "id": "sahu_008",
+    "nombre": "Pastillas Defumación Neutros (Paquete x12)",
+    "categoria": "Defumación y Carbones",
+    "precio_minorista": 1400,
+    "precio_mayorista": null,
+    "cantidad_minima_mayorista": null,
+    "stock": 100,
+    "imagen": "/img/pastillas-neutras-12.jpg"
+  },
+  {
+    "id": "sahu_009",
+    "nombre": "Pastillas Defumación Neutros (Paquete x25)",
+    "categoria": "Defumación y Carbones",
+    "precio_minorista": 2600,
+    "precio_mayorista": null,
+    "cantidad_minima_mayorista": null,
+    "stock": 100,
+    "imagen": "/img/pastillas-neutras-25.jpg"
+  },
+  {
+    "id": "sahu_010",
+    "nombre": "Pastillas Defumación con Aromas (Paquete x6)",
+    "categoria": "Defumación y Carbones",
+    "precio_minorista": 900,
+    "precio_mayorista": null,
+    "cantidad_minima_mayorista": null,
+    "stock": 100,
+    "imagen": "/img/pastillas-aroma-6.jpg"
+  },
+  {
+    "id": "sahu_011",
+    "nombre": "Pastillas Defumación con Aromas (Paquete x12)",
+    "categoria": "Defumación y Carbones",
+    "precio_minorista": 1700,
+    "precio_mayorista": null,
+    "cantidad_minima_mayorista": null,
+    "stock": 100,
+    "imagen": "/img/pastillas-aroma-12.jpg"
+  },
+  {
+    "id": "sahu_012",
+    "nombre": "Pastillas Defumación con Aromas (Paquete x25)",
+    "categoria": "Defumación y Carbones",
+    "precio_minorista": 3100,
+    "precio_mayorista": null,
+    "cantidad_minima_mayorista": null,
+    "stock": 100,
+    "imagen": "/img/pastillas-aroma-25.jpg"
+  },
+  {
+    "id": "sahu_013",
+    "nombre": "Carbón para Sahumar (Unidad)",
+    "categoria": "Defumación y Carbones",
+    "precio_minorista": 95,
+    "precio_mayorista": null,
+    "cantidad_minima_mayorista": null,
+    "stock": 100,
+    "imagen": "/img/carbon-1.jpg"
+  },
+  {
+    "id": "sahu_014",
+    "nombre": "Carbón para Sahumar (Paquete x10)",
+    "categoria": "Defumación y Carbones",
+    "precio_minorista": 800,
+    "precio_mayorista": null,
+    "cantidad_minima_mayorista": null,
+    "stock": 100,
+    "imagen": "/img/carbon-10.jpg"
+  },
+  {
+    "id": "sahu_015",
+    "nombre": "Carbón para Sahumar (Paquete x30)",
+    "categoria": "Defumación y Carbones",
+    "precio_minorista": 2200,
+    "precio_mayorista": null,
+    "cantidad_minima_mayorista": null,
+    "stock": 100,
+    "imagen": "/img/carbon-30.jpg"
+  },
+  {
+    "id": "sahu_016",
+    "nombre": "Tibetanos Varios (Paquete x10)",
+    "categoria": "Sahumerios Minorista",
+    "precio_minorista": 1000,
+    "precio_mayorista": null,
+    "cantidad_minima_mayorista": null,
+    "stock": 100,
+    "imagen": "/img/tibetanos-10.jpg"
+  },
+  {
+    "id": "sahu_017",
+    "nombre": "Tibetanos Varios (Paquete x15)",
+    "categoria": "Sahumerios Minorista",
+    "precio_minorista": 1500,
+    "precio_mayorista": null,
+    "cantidad_minima_mayorista": null,
+    "stock": 100,
+    "imagen": "/img/tibetanos-15.jpg"
+  },
+  {
+    "id": "sahu_018",
+    "nombre": "Tibetanos Varios (Paquete x20)",
+    "categoria": "Sahumerios Minorista",
+    "precio_minorista": 2000,
+    "precio_mayorista": null,
+    "cantidad_minima_mayorista": null,
+    "stock": 100,
+    "imagen": "/img/tibetanos-20.jpg"
+  },
+  {
+    "id": "combo_001",
+    "nombre": "Combo 1 (10 Sahu. Dobles + 5 Triangulitos)",
+    "categoria": "Combos Promocionales",
+    "precio_minorista": 1200,
+    "precio_mayorista": null,
+    "cantidad_minima_mayorista": null,
+    "stock": 50,
+    "imagen": "/img/combo-1.jpg"
+  },
+  {
+    "id": "combo_002",
+    "nombre": "Combo 2 (15 Sahu. Dobles + 6 Carbones)",
+    "categoria": "Combos Promocionales",
+    "precio_minorista": 1500,
+    "precio_mayorista": null,
+    "cantidad_minima_mayorista": null,
+    "stock": 50,
+    "imagen": "/img/combo-2.jpg"
+  },
+  {
+    "id": "combo_003",
+    "nombre": "Combo 3 (10 Sahu. Triples + 5 Triangulitos)",
+    "categoria": "Combos Promocionales",
+    "precio_minorista": 1400,
+    "precio_mayorista": null,
+    "cantidad_minima_mayorista": null,
+    "stock": 50,
+    "imagen": "/img/combo-3.jpg"
+  },
+  {
+    "id": "combo_004",
+    "nombre": "Combo 4 (15 Sahu. Triples + 6 Carbones)",
+    "categoria": "Combos Promocionales",
+    "precio_minorista": 2100,
+    "precio_mayorista": null,
+    "cantidad_minima_mayorista": null,
+    "stock": 50,
+    "imagen": "/img/combo-4.jpg"
+  },
+  {
+    "id": "mayor_001",
+    "nombre": "OPCIÓN 1: Sahu. Doble Empaste (Paquete x50)",
+    "categoria": "Para Revendedores (Mayorista)",
+    "precio_minorista": 4100,
+    "precio_mayorista": 3800,
+    "cantidad_minima_mayorista": 3,
+    "stock": 100,
+    "imagen": "/img/revendedor-opcion-1.jpg"
+  },
+  {
+    "id": "mayor_002",
+    "nombre": "OPCIÓN 2: Sahu. Triple Empaste (Paquete x50)",
+    "categoria": "Para Revendedores (Mayorista)",
+    "precio_minorista": 4800,
+    "precio_mayorista": 4500,
+    "cantidad_minima_mayorista": 3,
+    "stock": 100,
+    "imagen": "/img/revendedor-opcion-2.jpg"
+  },
+  {
+    "id": "mayor_003",
+    "nombre": "OPCIÓN 3: Triangulitos (Paquete x50)",
+    "categoria": "Para Revendedores (Mayorista)",
+    "precio_minorista": 4800,
+    "precio_mayorista": 4500,
+    "cantidad_minima_mayorista": 3,
+    "stock": 100,
+    "imagen": "/img/revendedor-opcion-3.jpg"
+  },
+  {
+    "id": "mayor_004",
+    "nombre": "OPCIÓN 4: Tibetanos (Paquete x50)",
+    "categoria": "Para Revendedores (Mayorista)",
+    "precio_minorista": 4300,
+    "precio_mayorista": 4000,
+    "cantidad_minima_mayorista": 3,
+    "stock": 100,
+    "imagen": "/img/revendedor-opcion-4.jpg"
+  },
+  {
+    "id": "mayor_005",
+    "nombre": "MIX SURTIDO (400 uds: 100 Tibetanos, 100 Triples, 100 Dobles, 100 Carbones)",
+    "categoria": "Para Revendedores (Mayorista)",
+    "precio_minorista": 34000,
+    "precio_mayorista": null,
+    "cantidad_minima_mayorista": null,
+    "stock": 10,
+    "imagen": "/img/revendedor-mix.jpg"
+  }
+]
