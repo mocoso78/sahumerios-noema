@@ -377,9 +377,13 @@ export default function TiendaPublica() {
               <div className="p-6 bg-white shrink-0">
                 <p className="text-sm font-semibold text-[#ff6600] mb-1 uppercase tracking-wider">{productoSeleccionado.categoria}</p>
                 <h2 className="text-2xl font-bold text-gray-900 mb-2 leading-tight">{productoSeleccionado.nombre}</h2>
-                
-  
-                
+
+                {productoSeleccionado.descripcion && (
+                  <p className="text-sm text-gray-600 mb-4 leading-relaxed border-b border-gray-100 pb-4">
+                    {productoSeleccionado.descripcion}
+                  </p>
+                )}
+
                 {productoSeleccionado.precio_mayorista && (
                   <div className="bg-orange-50 border-l-4 border-[#ff6600] p-4 rounded-r">
                     <p className="text-lg font-bold text-orange-900">🔥 Mega oferta: ${productoSeleccionado.precio_mayorista}</p>
