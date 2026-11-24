@@ -16,7 +16,7 @@ export default function TiendaPublica() {
   const [notificacion, setNotificacion] = useState<any | null>(null);
   const timeoutRef = useRef<NodeJS.Timeout | null>(null);
 
-  const numeroWhatsApp = "5491164219993"; 
+  const numeroWhatsApp = "5491136179372"; 
   const [deferredPrompt, setDeferredPrompt] = useState<any>(null);
   const [isInstallable, setIsInstallable] = useState(false);
 
