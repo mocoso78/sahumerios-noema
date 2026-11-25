@@ -201,11 +201,21 @@ export default function TiendaPublica() {
 
       <div className="bg-white border-b p-4 flex flex-col sm:flex-row gap-4 items-center sticky top-0 z-10 shadow-sm">
         <input type="text" placeholder="🔍 Buscar por nombre o aroma..." value={busqueda} onChange={(e) => setBusqueda(e.target.value)} className="w-full sm:w-72 border border-gray-300 rounded-full px-4 py-2 text-sm focus:outline-none focus:border-orange-500"/>
-<div className="flex gap-2 overflow-x-auto w-full pb-2 sm:pb-0 scrollbar-hide">
+<div className="flex items-center gap-2 overflow-x-auto w-full pb-2 sm:pb-0 scrollbar-hide">
   {categorias.map(cat => (
-    <button key={cat} onClick={() => setCategoriaActiva(cat)} className="px-4 py-1.5 rounded-full text-sm font-medium border bg-white text-gray-700">{cat}</button>
+    <button
+      key={cat}
+      onClick={() => setCategoriaActiva(cat)}
+      className={`px-4 py-1.5 rounded-full text-sm font-medium border whitespace-nowrap shrink-0 transition-colors ${
+        categoriaActiva === cat
+          ? 'bg-[#3c2a20] text-white border-[#3c2a20]'
+          : 'bg-white text-gray-700 border-gray-300'
+      }`}
+    >
+      {cat}
+    </button>
   ))}
-</div>      </div>
+</div>     </div>
 
       <div className="max-w-7xl mx-auto p-4 sm:p-6 flex flex-col lg:flex-row gap-6 flex-1 w-full relative">
         <div className="flex-1 pb-20 lg:pb-0">
@@ -341,7 +351,9 @@ export default function TiendaPublica() {
           <div className="bg-white rounded-2xl w-full sm:max-w-3xl h-auto flex flex-col md:flex-row overflow-hidden shadow-2xl relative max-h-[90vh]" onClick={e => e.stopPropagation()}>
             <button className="absolute top-4 right-4 bg-white/90 backdrop-blur w-8 h-8 rounded-full flex items-center justify-center font-bold text-gray-700 z-10 shadow hover:bg-gray-200" onClick={() => setProductoSeleccionado(null)}>✕</button>
             
-            {/* Sector de Fotos */}
+            {/{/* Sector de Fotos */}
+            <div className="relative w-full md:w-1/2 bg-[#2c1e16] shrink-0 flex flex-col">
+               <div className="relative w-full h-56 sm:h-72 md:h-auto md:flex-1 md:min-h-[300px]"></div>* Sector de Fotos */}
             <div className="relative w-full md:w-1/2 h-64 sm:h-auto bg-[#2c1e16] shrink-0 flex flex-col">
                <div className="flex-1 relative min-h-[200px] sm:min-h-[300px]">
                  <img 
