@@ -351,11 +351,9 @@ export default function TiendaPublica() {
           <div className="bg-white rounded-2xl w-full sm:max-w-3xl h-auto flex flex-col md:flex-row overflow-hidden shadow-2xl relative max-h-[90vh]" onClick={e => e.stopPropagation()}>
             <button className="absolute top-4 right-4 bg-white/90 backdrop-blur w-8 h-8 rounded-full flex items-center justify-center font-bold text-gray-700 z-10 shadow hover:bg-gray-200" onClick={() => setProductoSeleccionado(null)}>✕</button>
             
-            {/{/* Sector de Fotos */}
+           {/* Sector de Fotos */}
             <div className="relative w-full md:w-1/2 bg-[#2c1e16] shrink-0 flex flex-col">
-               <div className="relative w-full h-56 sm:h-72 md:h-auto md:flex-1 md:min-h-[300px]"></div>* Sector de Fotos */}
-            <div className="relative w-full md:w-1/2 h-64 sm:h-auto bg-[#2c1e16] shrink-0 flex flex-col">
-               <div className="flex-1 relative min-h-[200px] sm:min-h-[300px]">
+               <div className="relative w-full h-56 sm:h-72 md:h-auto md:flex-1 md:min-h-[300px]">
                  <img 
                    src={imagenActiva} 
                    alt={productoSeleccionado.nombre} 
