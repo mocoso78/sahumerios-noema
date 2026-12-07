@@ -77,6 +77,12 @@ export default function AdminPage() {
 
   // Métricas de stock
   const categorias = useMemo(() => ['Todas', ...Array.from(new Set(productos.map(p => p.categoria)))], [productos]);
+  const categoriasSelect = useMemo(() => {
+    const base = ['Yeso', 'Sahumerios', 'Souvenirs', 'Sahumerios x Mayor', 'Combos', 'Defumación y Carbones'];
+    const existentes = productos.map(p => p.categoria).filter(Boolean);
+    return Array.from(new Set([...base, ...existentes]));
+  }, [productos]);
+
   const totalProductos = productos.length;
   const sinStock = productos.filter(p => (p.stock || 0) === 0).length;
   const stockBajo = productos.filter(p => (p.stock || 0) > 0 && (p.stock || 0) < 5).length;
@@ -349,8 +355,18 @@ export default function AdminPage() {
                       <tr key={prod.id} className={`hover:bg-stone-50 transition-colors ${(prod.stock || 0) === 0 ? 'bg-red-50/40' : ''}`}>
                         <td className="px-4 py-3">
                           <div className="flex items-center gap-3">
-                            {prod.imagen && (
-                              <img src={prod.imagen} alt={prod.nombre} className="w-10 h-10 object-cover rounded-lg border border-stone-200 flex-shrink-0" onError={e => (e.currentTarget.style.display = 'none')} />
+                            {prod.imagen ? (
+                              <img
+                                key={prod.imagen}
+                                src={prod.imagen}
+                                alt={prod.nombre}
+                                className="w-10 h-10 object-cover rounded-lg border border-stone-200 flex-shrink-0 bg-stone-100"
+                                onError={e => (e.currentTarget.style.display = 'none')}
+                              />
+                            ) : (
+                              <div className="w-10 h-10 rounded-lg border border-dashed border-stone-300 bg-stone-50 flex items-center justify-center text-stone-400 text-xs flex-shrink-0">
+                                📷
+                              </div>
                             )}
                             <div>
                               <p className="font-semibold text-stone-900 text-sm leading-tight">{prod.nombre}</p>
@@ -447,7 +463,7 @@ export default function AdminPage() {
                 <label className="block font-semibold text-stone-700 mb-1">Categoría *</label>
                 <select value={formulario.categoria} onChange={e => setFormulario({ ...formulario, categoria: e.target.value })}
                   className="w-full p-2.5 rounded-xl border border-stone-300 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-700">
-                  {['Yeso', 'Sahumerios', 'Souvenirs', 'Sahumerios x Mayor', 'Combos'].map(c => (
+                  {categoriasSelect.map(c => (
                     <option key={c} value={c}>{c}</option>
                   ))}
                 </select>
@@ -493,7 +509,7 @@ export default function AdminPage() {
                 <p className="text-[11px] text-stone-500 uppercase font-semibold mb-1">Imagen Principal</p>
                 <div className="flex gap-2 items-start mb-3">
                   {formulario.imagen && (
-                    <img src={formulario.imagen} alt="Principal" className="w-16 h-16 object-cover rounded-xl border border-stone-200 flex-shrink-0" onError={e => (e.currentTarget.style.display = 'none')} />
+                    <img key={formulario.imagen} src={formulario.imagen} alt="Principal" className="w-16 h-16 object-cover rounded-xl border border-stone-200 flex-shrink-0" onError={e => (e.currentTarget.style.display = 'none')} />
                   )}
                   <div className="flex-1 flex flex-col gap-1.5">
                     <label className={`flex items-center justify-center gap-2 py-2 px-3 rounded-xl border-2 border-dashed cursor-pointer transition-colors text-stone-600 ${subiendoImagen ? 'border-amber-300 bg-amber-50 text-amber-700' : 'border-stone-300 hover:border-amber-400 hover:bg-amber-50'}`}>
@@ -513,7 +529,7 @@ export default function AdminPage() {
                 {imagenesExtra.length > 0 && (
                   <div className="flex gap-2 mb-2">
                     {imagenesExtra.map((img, i) => (
-                      <div key={i} className="relative group">
+                      <div key={`${img}-${i}`} className="relative group">
                         <img src={img} alt={`Extra ${i + 1}`} className="w-14 h-14 object-cover rounded-xl border-2 border-stone-200" onError={e => (e.currentTarget.style.display = 'none')} />
                         <button type="button" onClick={() => setImagenesExtra(prev => prev.filter((_, idx) => idx !== i))}
                           className="absolute -top-1.5 -right-1.5 bg-red-500 text-white w-5 h-5 rounded-full text-[10px] font-bold flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">✕</button>
@@ -545,8 +561,8 @@ export default function AdminPage() {
                 <button type="button" onClick={() => setModalAbierto(false)} className="px-4 py-2.5 text-stone-600 hover:bg-stone-100 rounded-xl transition-colors cursor-pointer font-semibold">
                   Cancelar
                 </button>
-                <button type="submit" className="px-5 py-2.5 bg-amber-900 hover:bg-amber-800 text-white rounded-xl shadow-md transition-colors cursor-pointer font-bold">
-                  {productoEnEdicion ? 'Guardar Cambios' : 'Crear Producto'}
+                <button type="submit" disabled={subiendoImagen} className="px-5 py-2.5 bg-amber-900 hover:bg-amber-800 disabled:opacity-50 text-white rounded-xl shadow-md transition-colors cursor-pointer font-bold">
+                  {subiendoImagen ? 'Subiendo foto...' : productoEnEdicion ? 'Guardar Cambios' : 'Crear Producto'}
                 </button>
               </div>
             </form>
