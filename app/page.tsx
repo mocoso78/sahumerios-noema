@@ -351,53 +351,93 @@ export default function TiendaPublica() {
           <div className="bg-white rounded-2xl w-full sm:max-w-3xl h-auto flex flex-col md:flex-row overflow-hidden shadow-2xl relative max-h-[90vh]" onClick={e => e.stopPropagation()}>
             <button className="absolute top-4 right-4 bg-white/90 backdrop-blur w-8 h-8 rounded-full flex items-center justify-center font-bold text-gray-700 z-10 shadow hover:bg-gray-200" onClick={() => setProductoSeleccionado(null)}>✕</button>
             
-           {/* Sector de Fotos */}
-            <div className="relative w-full md:w-1/2 bg-[#2c1e16] shrink-0 flex flex-col">
-               <div className="relative w-full h-56 sm:h-72 md:h-auto md:flex-1 md:min-h-[300px]">
-                 <img 
-                   src={imagenActiva} 
-                   alt={productoSeleccionado.nombre} 
-                   className="w-full h-full object-cover absolute inset-0 transition-opacity duration-300" 
-                   onError={(e) => e.currentTarget.src = 'https://via.placeholder.com/600x400?text=Sin+Foto'} 
-                 />
-               </div>
-               
-               {/* Galería de miniaturas */}
-               {productoSeleccionado.imagenes && productoSeleccionado.imagenes.length > 0 && (
-                 <div className="flex gap-2 p-3 bg-[#1a110c] overflow-x-auto shrink-0 scrollbar-hide border-t border-stone-800">
-                   <img 
-                     src={productoSeleccionado.imagen} 
-                     onClick={() => setImagenActiva(productoSeleccionado.imagen)}
-                     className={`w-14 h-14 object-cover rounded cursor-pointer border-2 transition-all flex-shrink-0 ${imagenActiva === productoSeleccionado.imagen ? 'border-[#ff6600] opacity-100' : 'border-transparent opacity-50 hover:opacity-100'}`}
-                   />
-                   {productoSeleccionado.imagenes.map((img: string, idx: number) => (
-                     <img 
-                       key={idx}
-                       src={img} 
-                       onClick={() => setImagenActiva(img)}
-                       className={`w-14 h-14 object-cover rounded cursor-pointer border-2 transition-all flex-shrink-0 ${imagenActiva === img ? 'border-[#ff6600] opacity-100' : 'border-transparent opacity-50 hover:opacity-100'}`}
-                     />
-                   ))}
-                 </div>
-               )}
+{/* Sector de Fotos */}
+            <div className="relative w-full md:w-1/2 bg-[#2c1e16] shrink-0 flex items-center justify-center">
+              <div className="relative w-full h-64 sm:h-80 md:h-full md:min-h-[380px] flex items-center justify-center">
+                {(() => {
+                  const todasLasFotos = Array.from(
+                    new Set(
+                      [productoSeleccionado.imagen, ...(productoSeleccionado.imagenes || [])].filter(
+                        (f): f is string => Boolean(f)
+                      )
+                    )
+                  );
+                  const indiceActual = Math.max(0, todasLasFotos.indexOf(imagenActiva || ''));
+
+                  return (
+                    <>
+                      <img
+                        src={imagenActiva || todasLasFotos[0]}
+                        alt={productoSeleccionado.nombre}
+                        className="w-full h-full object-contain transition-opacity duration-300"
+                        onError={(e) => {
+                          e.currentTarget.src = 'https://via.placeholder.com/600x400?text=Sin+Foto';
+                        }}
+                      />
+
+                      {todasLasFotos.length > 1 && (
+                        <>
+                          <button
+                            type="button"
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              const anterior = (indiceActual - 1 + todasLasFotos.length) % todasLasFotos.length;
+                              setImagenActiva(todasLasFotos[anterior]);
+                            }}
+                            className="absolute left-2.5 top-1/2 -translate-y-1/2 bg-black/55 hover:bg-black/80 text-white w-9 h-9 rounded-full flex items-center justify-center text-2xl leading-none pb-0.5 backdrop-blur-sm transition z-10"
+                            aria-label="Foto anterior"
+                          >
+                            ‹
+                          </button>
+
+                          <button
+                            type="button"
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              const siguiente = (indiceActual + 1) % todasLasFotos.length;
+                              setImagenActiva(todasLasFotos[siguiente]);
+                            }}
+                            className="absolute right-2.5 top-1/2 -translate-y-1/2 bg-black/55 hover:bg-black/80 text-white w-9 h-9 rounded-full flex items-center justify-center text-2xl leading-none pb-0.5 backdrop-blur-sm transition z-10"
+                            aria-label="Foto siguiente"
+                          >
+                            ›
+                          </button>
+
+                          <div className="absolute bottom-2.5 left-1/2 -translate-x-1/2 bg-black/60 text-white text-xs font-medium px-2.5 py-0.5 rounded-full backdrop-blur-sm z-10">
+                            {indiceActual + 1} / {todasLasFotos.length}
+                          </div>
+                        </>
+                      )}
+                    </>
+                  );
+                })()}
+              </div>
             </div>
-            
+
             {/* Sector de Información */}
-            <div className="w-full md:w-1/2 flex flex-col relative bg-gray-50 overflow-y-auto">
-              <div className="p-6 bg-white shrink-0">
-                <p className="text-sm font-semibold text-[#ff6600] mb-1 uppercase tracking-wider">{productoSeleccionado.categoria}</p>
-                <h2 className="text-2xl font-bold text-gray-900 mb-2 leading-tight">{productoSeleccionado.nombre}</h2>
+            <div className="w-full md:w-1/2 flex flex-col relative bg-white overflow-y-auto">
+              <div className="p-4 sm:p-6 bg-white shrink-0">
+                <span className="inline-block text-[11px] font-bold text-[#ff6600] bg-orange-50 px-2.5 py-0.5 rounded-full uppercase tracking-wider mb-1.5">
+                  {productoSeleccionado.categoria}
+                </span>
+                <h2 className="text-xl sm:text-2xl font-bold text-gray-900 mb-2 leading-snug">
+                  {productoSeleccionado.nombre}
+                </h2>
 
                 {productoSeleccionado.descripcion && (
-                  <p className="text-sm text-gray-600 mb-4 leading-relaxed border-b border-gray-100 pb-4">
+                  <p className="text-sm text-gray-600 mb-3.5 leading-relaxed border-b border-gray-100 pb-3.5 whitespace-pre-line">
                     {productoSeleccionado.descripcion}
                   </p>
                 )}
 
                 {productoSeleccionado.precio_mayorista && (
-                  <div className="bg-orange-50 border-l-4 border-[#ff6600] p-4 rounded-r">
-                    <p className="text-lg font-bold text-orange-900">🔥 Mega oferta: ${productoSeleccionado.precio_mayorista}</p>
-                    <p className="text-xs text-orange-700 mt-1">Llevando {productoSeleccionado.cantidad_minima_mayorista} unidades o más de este producto.</p>
+                  <div className="bg-orange-50 border border-orange-100 border-l-4 border-l-[#ff6600] px-3.5 py-2.5 rounded-r-lg">
+                    <p className="text-sm sm:text-base font-bold text-orange-900">
+                      🔥 Mega oferta: ${productoSeleccionado.precio_mayorista}
+                    </p>
+                    <p className="text-xs text-orange-700 mt-0.5">
+                      Llevando {productoSeleccionado.cantidad_minima_mayorista} unidades o más de este producto.
+                    </p>
                   </div>
                 )}
               </div>
